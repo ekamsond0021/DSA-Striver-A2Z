@@ -1,0 +1,15 @@
+# Executable files
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Linux executable
+*.out
+
+# Log files
+*.log
+
+# VS Code settings (optional)
+.vscode/
